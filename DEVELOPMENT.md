@@ -12,4 +12,10 @@
 | V10.2 | Reuse process stat data; hidden-panel optimization |
 | V10.3 | Optional callback profiler and resource label optimization |
 
-Public version planned: v0.1.0-alpha. This history summarizes reported experiments, not a verified sequence of published commits. Source import pending.
+| V11.0 | X11 graphical window detection, waiting/paused states and listener labels |
+| V11.1 | Static activity states, no visual animation |
+| V11.2–V11.3 | Sidebar spacing and fixed GtkBox layout |
+| V11.4–V11.7 | Border and background rendering adjustments |
+| V11.8–V11.9 | Experimental CSS changes discarded; returned to V11.7 |
+
+Public version: v0.1.0-alpha. This history summarizes reported experiments, not a verified sequence of published commits. V11.7 is the local reference; exact remote archive verification pending.
