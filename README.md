@@ -2,7 +2,7 @@
 
 *Feel the pulse of your system.*
 
-Documentación técnica del prototipo nativo C/GTK3/VTE basado en Xfce Terminal. Versión de referencia v0.1.0-alpha / V11.7. Archivo fuente actualizado según el mantenedor; verificación exacta del archivo remoto y compilación limpia pendientes.
+Documentación técnica del prototipo nativo C/GTK3/VTE basado en Xfce Terminal. Versión de referencia v0.1.0-alpha / V11.7. Los dos archivos fuente modificados coinciden byte por byte con la versión local V11.7; compilación limpia pendiente.
 
 - [Architecture / Arquitectura](ARCHITECTURE.md)
 - [Development history / Historial](DEVELOPMENT.md)
