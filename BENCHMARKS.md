@@ -16,3 +16,6 @@ V10.3 profiler output:
 ```
 
 Short local observations, not independently reproduced. Callback elapsed times exclude deferred rendering and are not CPU percentages. V10.3 total CPU usage was not measured. No demonstrated advantage over upstream or long-term stability claim.
+
+## V11.0 observations
+Reported monitor callback samples: typically 16–27 ms, with spikes near 60 and 80 ms. No total CPU measurement for V11.0 or V11.7. V11.1 removed visual animations; V11.7 has not been benchmarked separately. Earlier animation timings do not describe the current static UI.
