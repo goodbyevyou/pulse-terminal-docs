@@ -18,4 +18,4 @@
 | V11.4–V11.7 | Border and background rendering adjustments |
 | V11.8–V11.9 | Experimental CSS changes discarded; returned to V11.7 |
 
-Public version: v0.1.0-alpha. This history summarizes reported experiments, not a verified sequence of published commits. V11.7 is the local reference; exact remote archive verification pending.
+Public version: v0.1.0-alpha. This history summarizes reported experiments, not a verified sequence of published commits. V11.7 is the local reference; both modified source files in the published archive verified byte-for-byte against the local reference. Clean-clone build pending.
